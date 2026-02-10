@@ -11,11 +11,8 @@ st.set_page_config(page_title="IntelliCar Pro", layout="wide")
 st.markdown(
     """
     <style>
-    .main { background-color: #fcfcfc; }
-    h1, h2, h3, h4, p, span { color: #111111 !important; font-family: 'Inter', sans-serif; }
-    
-    .stMetricValue { color: #1a1a1a !important; font-weight: 800 !important; }
-    .stMetricLabel { color: #555555 !important; font-weight: 500 !important; }
+    .main { background-color: transparent !important; }
+    h1, h2, h3, h4, p, span { font-family: 'Inter', sans-serif; }
     
     .prediction-card {
         background: #ffffff;
@@ -25,9 +22,14 @@ st.markdown(
         border: 2px solid #ff4b4b;
         box-shadow: 0 15px 35px rgba(255, 75, 75, 0.1);
         margin: 1.5rem 0;
+        color: #111111; /* Ensure text inside white card is dark */
     }
     
-    .price-value { color: #ff4b4b; font-size: 5rem; font-weight: 900; margin: 0; }
+    .prediction-card h1, .prediction-card h2, .prediction-card h3, .prediction-card p, .prediction-card span {
+        color: #111111 !important;
+    }
+    
+    .price-value { color: #ff4b4b !important; font-size: 5rem; font-weight: 900; margin: 0; }
     
     .stDataFrame { border-radius: 12px; overflow: hidden; border: 1px solid #e0e0e0; }
 
@@ -38,7 +40,6 @@ st.markdown(
         h1 { font-size: 2.2rem !important; }
         h2 { font-size: 1.8rem !important; }
         h3 { font-size: 1.5rem !important; }
-        .stMetricValue { font-size: 1.5rem !important; }
     }
     </style>
     """,
