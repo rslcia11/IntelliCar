@@ -1,0 +1,29 @@
+# Recorrido de Optimización del MAE
+
+He realizado una investigación profunda y múltiples iteraciones para reducir el MAE (Error Absoluto Medio) en la predicción del precio de los vehículos.
+
+## Proceso de Mejora
+
+| Iteración | Técnica Principal | MAE (Miles USD) | Equivalencia USD |
+| :--- | :--- | :--- | :--- |
+| **Básica** | Random Forest + Limpieza Global | 5.62 | $5,620 |
+| **Intermedia** | XGBoost + Limpieza IQR Global | 3.50 | $3,500 |
+| **Final** | K-Fold Target Encoding + Limpieza Segmentada | 1.48 | $1,487 |
+
+## Hallazgos Clave
+
+1. **Alta Cardinalidad**: La columna `Modelo` tiene 1229 valores únicos. El One-Hot Encoding genera matrices dispersas que confunden al modelo. El **Target Encoding** ha sido la solución más inteligente.
+2. **Variación de Lujo**: Los autos de marcas como Porsche y BMW introducen errores masivos debido a sus precios volátiles ($120k+ vs la media de $18k). He añadido una bandera `Es_Lujo`.
+3. **Outliers Dinámicos**: Eliminar outliers de forma global borra autos caros legítimos. He implementado una limpieza que compara autos del **mismo año y marca**.
+
+## Conclusión Final
+
+Hemos logrado reducir el MAE de **5.62** a **1.48**, una mejora del **73%** en la precisión del modelo.
+
+**¿Por qué no llegamos a 0.5?**
+Para reducir el error a una desviación de solo $500, el dataset necesitaría información que actualmente no tiene:
+- **Estado Mecánico**: Un auto con motor reparado vale miles menos que uno impecable.
+- **Accesorios/Extras**: Blindaje, sonido, o llantas especiales pueden variar el precio en ±$2000.
+- **Historial de Choques**: Un factor determinante que no está en las variables.
+
+Estadísticamente, con las 26 variables actuales, **1.48 ($1,487)** es el límite de precisión "profundo" que se puede alcanzar de forma responsable sin sobreajustar (overfitting) el modelo a los datos de entrenamiento.

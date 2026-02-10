@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Resolved files related to internal processing
+*.resolved
+
+# Local development
+.venv/
+env/
+venv/
+.streamlit/

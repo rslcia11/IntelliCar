@@ -1,0 +1,26 @@
+# Roadmap de Evolución: IntelliCar Pro v5.0 (Nivel Senior)
+
+Para transformar este proyecto de una herramienta de consulta a una plataforma de **Inteligencia de Mercado Automotriz**, propongo las siguientes evoluciones técnicas:
+
+## 1. Análisis de Depreciación Proyectada
+No solo decir cuánto vale hoy, sino proyectar cuánto valdrá en 1, 2 y 3 años.
+- **Implementación**: Usar el modelo para predecir el mismo auto pero con `Antigüedad + N` y `KM + Proyección`.
+- **Valor**: Ayuda al usuario a decidir si es un buen momento para comprar o vender.
+
+## 2. Indicador de "Oportunidad de Mercado" (Deal Rating)
+Comparar el precio de un anuncio real con la predicción del modelo.
+- **Lógica**: 
+    - Precio < Predicción - MAE: **Gran Oferta** 🔥
+    - Precio ≈ Predicción: **Precio Justo** ✅
+    - Precio > Predicción + MAE: **Sobreprecio** ⚠️
+- **Visualización**: Badges de colores en el Explorador de Mercado.
+
+## 3. Gráficos Comparativos (Market Insights)
+Visualizar la curva de precios por año para una marca/modelo específica.
+- **Tecnología**: Integrar `Plotly` para gráficos interactivos de dispersión (Scatter plots).
+
+## 4. Reporte PDF Profesional
+Permitir al usuario descargar un PDF formal con la valoración del vehículo, incluyendo el logo de la plataforma y el resumen técnico.
+
+---
+**¿Con cuál de estas innovaciones te gustaría empezar para volver el sitio totalmente "Pro"?**

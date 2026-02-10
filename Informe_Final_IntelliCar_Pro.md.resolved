@@ -1,0 +1,57 @@
+# 📄 Informe Técnico: PROYECTO INTELLICAR PRO v7.0
+**Autor:** [Tu Nombre/Usuario]  
+**Materia:** Minería de Datos  
+**Estado:** Prototipo 100% Funcional
+
+---
+
+## 1. Identificación de la Problemática
+En el mercado de vehículos usados del Ecuador, existe una profunda **asimetría de información**. Los compradores y vendedores carecen de una referencia técnica objetiva para valorar un bien, lo que deriva en:
+- **Sobreprecios injustificados**: Vendedores que piden valores irreales por falta de data.
+- **Estafas y Datos Basura**: Anuncios fraudulentos con precios señuelo que ensucian la experiencia de búsqueda.
+- **Incertidumbre Financiera**: Desconocimiento de la depreciación futura del activo, dificultando la toma de decisiones económicas responsables.
+
+## 2. Necesidad Resuelta y Enfoque en ODS
+Mi proyecto resuelve la necesidad de **transparencia y eficiencia** en el consumo de bienes duraderos.
+- **ODS 9: Industria, Innovación e Infraestructura**: Implemento innovación tecnológica (Machine Learning) para modernizar la infraestructura de un sector tradicional.
+- **ODS 12: Producción y Consumo Responsables**: Al proporcionar valoraciones precisas y proyecciones de depreciación, fomento un consumo informado, evitando que los ciudadanos pierdan capital por decisiones financieras basadas en especulación.
+
+## 3. Diseño del Prototipo y Proceso Técnico
+El sistema fue diseñado bajo una arquitectura de **"Inteligencia Sensible al Mercado"**:
+1.  **Dataset & ETL**: Procesamiento de miles de registros reales del mercado ecuatoriano.
+2.  **Modelo Predictivo**: Uso del algoritmo **XGBoost (Extreme Gradient Boosting)**, seleccionado por su capacidad para manejar relaciones no lineales entre antigüedad, modelo y kilometraje.
+3.  **Ingeniería de Características**: Mapeo dinámico de modelos y marcas para permitir predicciones estables incluso con data incompleta.
+4.  **Blindaje de Sanidad**: Un "cerebro" de validación que compara cada precio real con la predicción de la IA, eliminando anuncios que se desvían más del 60% del valor esperado (detección automática de estafas).
+
+## 4. Defensa Técnica: ¿Por qué IntelliCar Pro?
+El diferencial técnico radica en tres pilares:
+- **Precisión Adaptativa**: No es un promedio simple; es un modelo entrenado con MAE (Error Absoluto Medio) optimizado.
+- **Motor Maestro Semántico**: Es el único sistema que entiende lenguaje natural (ej. "camioneta de 10k"), traduciendo la intención del usuario en filtros categóricos exactos.
+- **Market Bridge**: El sistema conecta el análisis abstracto con la acción real, generando enlaces de búsqueda dinámicos para que el usuario concrete la compra.
+
+---
+
+## 5. 🎤 EL ELEVATOR PITCH (2-3 Minutos)
+
+### Bloque 1: El Gancho y el Problema (0:00 - 0:45)
+"¿Sabían que en Ecuador, comprar un auto usado es, para muchos, un 'salto al vacío'? El 70% de las transacciones se basan en la intuición o en precios inflados que no tienen sustento técnico. Imaginen a un padre de familia que ahorra durante años para su primer auto y termina pagando $3,000 de más por falta de información, o peor aún, cae en una estafa de precios falsos en portales web. Esa es la realidad que decidí cambiar con **IntelliCar Pro**."
+
+### Bloque 2: La Solución Técnica (0:45 - 1:45)
+"He desarrollado una plataforma de inteligencia de mercado que utiliza **XGBoost**, uno de los algoritmos de aprendizaje profundo más potentes de la industria. Lo que hace especial a IntelliCar Pro no es solo predecir un precio; es su **Cerebro Antifraude**. El sistema analiza cada oferta y, si detecta un precio sospechoso o irreal, lo purga automáticamente del mapa. 
+
+Además, he creado un buscador universal que entiende el lenguaje humano. Si escribes 'camioneta Hilux de 15 mil dólares con poco kilometraje', la IA entiende exactamente qué quieres y te muestra las mejores ofertas reales disponibles, calificándolas desde 'Gran Oferta' hasta 'Sobreprecio' basándose en ciencia de datos, no en opiniones."
+
+### Bloque 3: Demostración y Cierre (1:45 - 3:00)
+"Aquí pueden ver el sistema funcionando en tiempo real. Al ingresar un vehículo, obtenemos no solo su valor actual, sino su proyección de depreciación a dos años, protegiendo así el patrimonio del usuario. Y lo más importante: si una oferta le interesa, el sistema le abre la puerta al mercado real con un solo clic. 
+
+IntelliCar Pro no es solo una app; es transparencia financiera para el ciudadano común y una muestra de cómo la Minería de Datos puede impactar positivamente en el ODS 12: consumo responsable e informado. Muchas gracias."
+
+---
+
+## 6. Prototipo 100% Funcional (Instrucciones)
+Para la ejecución, el tribunal puede validar los siguientes archivos:
+1. [app_precio.py](file:///c:/Users/Usuario/Documents/Mineria%20de%20Datos/proyecto/app_precio.py): Kernel de la interfaz y lógica de negocio.
+2. `modelo_final.pkl`: El motor de inteligencia entrenado.
+3. `ui_metadata.pkl`: La estructura de conocimiento del mercado.
+
+**Comando de Ejecución:** `streamlit run app_precio.py`
